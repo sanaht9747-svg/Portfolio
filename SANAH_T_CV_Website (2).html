@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SANAH.T - Diploma Mechanical Engineering student CV">
+<title>SANAH.T | Student CV</title>
+<style>
+:root{--navy:#142746;--blue:#2458a5;--light:#eaf1ff;--ink:#17243b;--muted:#64748b}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#f2f5fa;color:var(--ink);line-height:1.7}
+header{background:var(--navy);color:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header h2{color:#8dbaff}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}nav a:hover{color:#8dbaff}
+.hero{background:linear-gradient(120deg,#142746,#2458a5);color:#fff;text-align:center;padding:70px 20px}
+.hero h1{font-size:clamp(38px,7vw,54px);letter-spacing:1px}.hero h3{color:#c5dcff;margin:8px 0 14px}.hero p{max-width:680px;margin:auto}
+.btn{display:inline-block;background:#8dbaff;color:#142746;padding:11px 22px;margin-top:22px;border:0;border-radius:7px;text-decoration:none;font-weight:bold;cursor:pointer}
+.container{width:min(90%,980px);margin:32px auto}.card{background:#fff;padding:26px;margin-bottom:20px;border-radius:12px;box-shadow:0 4px 16px #17243b0d;border-left:4px solid var(--blue)}
+.card h2{color:var(--blue);font-size:21px;margin-bottom:12px}.card h3{font-size:16px;margin:4px 0}.card p{color:#475569}.card ul{padding-left:22px;color:#475569}
+.skill-list{display:flex;flex-wrap:wrap;gap:9px}.skill-list span{background:var(--light);color:var(--blue);padding:7px 13px;border-radius:20px;font-size:14px}
+.contact a{color:var(--blue);text-decoration:none}
+footer{background:var(--navy);color:white;text-align:center;padding:18px}
+@media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center;gap:14px}.hero{padding:52px 18px}.container{width:92%}.card{padding:21px}}
+@media print{@page{size:A4;margin:14mm}body{background:#fff;font-size:10.5pt}header nav,.btn,footer{display:none!important}.hero{background:#fff;color:#111;padding:15px;border-bottom:2px solid #2458a5}.hero h3{color:#333}.container{width:100%;margin:12px auto}.card{box-shadow:none;border:1px solid #ddd;border-left:3px solid #2458a5;padding:15px;margin-bottom:10px;break-inside:avoid}.card h2{font-size:15pt}}
+</style>
+</head>
+<body>
+<header>
+  <h2>SANAH.T</h2>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<section class="hero">
+  <h1>SANAH.T</h1>
+  <h3>Diploma Student — Mechanical Engineering</h3>
+  <p>A dedicated and enthusiastic student interested in developing technical skills and gaining practical experience in mechanical engineering.</p>
+  <button class="btn" type="button" onclick="downloadCV()">Print / Save CV as PDF</button>
+</section>
+<main class="container">
+  <section class="card" id="about">
+    <h2>Career Objective</h2>
+    <p>To develop my technical skills and gain practical experience in mechanical engineering. I aim to enhance my knowledge, learn new technologies, and contribute effectively to an organization while improving my professional abilities.</p>
+  </section>
+  <section class="card" id="education">
+    <h2>Educational Qualifications</h2>
+    <h3>Diploma in Mechanical Engineering</h3>
+    <p>SSM Polytechnic College<br>Currently pursuing — 4th Semester</p>
+    <br>
+    <h3>SSLC / 10th Standard</h3>
+    <p>Passed in 2023<br><strong>Percentage: 92%</strong></p>
+  </section>
+  <section class="card" id="skills">
+    <h2>Technical &amp; Personal Skills</h2>
+    <div class="skill-list">
+      <span>Basic Computer Knowledge</span><span>Teamwork</span><span>Communication</span><span>Problem-solving attitude</span><span>Adaptability</span><span>Willingness to learn</span>
+    </div>
+  </section>
+  <section class="card">
+    <h2>Personal Strengths</h2>
+    <ul><li>Hardworking and dedicated</li><li>Responsible and disciplined</li><li>Quick learner</li><li>Positive attitude</li><li>Ability to work in a team</li></ul>
+  </section>
+  <section class="card">
+    <h2>Areas of Interest</h2>
+    <ul><li>Mechanical Engineering</li><li>Manufacturing and Production</li><li>Engineering Technology</li><li>Practical Technical Learning</li></ul>
+  </section>
+  <section class="card contact" id="contact">
+    <h2>Contact Information</h2>
+    <p><strong>Phone:</strong> <a href="tel:9567125298">9567125298</a></p>
+    <p><strong>Email:</strong> <a href="mailto:tsanah87@gmail.com">tsanah87@gmail.com</a></p>
+    <p><strong>Location:</strong> Kerala, India</p>
+  </section>
+  <section class="card">
+    <h2>Declaration</h2>
+    <p>I hereby declare that the information provided above is true and correct to the best of my knowledge and belief.</p>
+    <br><h3>SANAH.T</h3><p>Candidate</p>
+  </section>
+</main>
+<footer>© <span id="year"></span> SANAH.T | Student CV</footer>
+<script>
+function downloadCV(){window.print();}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
